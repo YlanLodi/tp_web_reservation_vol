@@ -1,0 +1,16 @@
+{
+    "name": "ylanl/projet",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Ylan Lodi",
+            "email": "ylan.lodi@gmail.com"
+        }
+    ],
+    "require": {}
+}
